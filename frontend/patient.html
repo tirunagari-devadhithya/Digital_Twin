@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MyHealth Twin | My Profile</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/patient.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+<!-- =====================================================
+     SIDEBAR
+     ===================================================== -->
+
+<aside class="sidebar">
+
+    <a href="dashboard.html" class="side-brand">
+
+        <div class="brand-mark">+</div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Health workspace</span>
+        </div>
+
+    </a>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            MY HEALTH
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html"
+               class="side-link">
+
+                <span class="side-icon">○</span>
+                Overview
+
+            </a>
+
+
+            <a href="patient.html"
+               class="side-link active">
+
+                <span class="side-icon">□</span>
+                My profile
+
+            </a>
+
+
+            <a href="timeline.html"
+               class="side-link">
+
+                <span class="side-icon">↗</span>
+                Health journey
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            UNDERSTAND
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="explanation.html"
+               class="side-link">
+
+                <span class="side-icon">?</span>
+                Why this forecast
+
+            </a>
+
+
+            <a href="simulation.html"
+               class="side-link">
+
+                <span class="side-icon">◇</span>
+                Explore a what-if
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="prototype-note">
+
+            <span class="note-small">
+                RESEARCH PROTOTYPE
+            </span>
+
+            <p>
+                Using synthetic healthcare data.
+            </p>
+
+        </div>
+
+
+        <a href="index.html"
+           class="logout-link">
+
+            ← Leave workspace
+
+        </a>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN
+     ===================================================== -->
+
+<main class="dashboard-main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <div class="mobile-brand">
+
+            <div class="brand-mark">
+                +
+            </div>
+
+            <strong>
+                MyHealth Twin
+            </strong>
+
+        </div>
+
+
+        <div class="patient-area">
+
+            <div class="patient-avatar">
+                D
+            </div>
+
+            <div>
+
+                <strong id="patientName">
+    Patient
+</strong>
+
+<span id="patientIdDisplay">
+    --
+</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         PAGE CONTENT
+         ================================================= -->
+
+    <section class="dashboard-content">
+
+
+        <!-- PAGE INTRO -->
+
+        <div class="profile-intro">
+
+            <div>
+
+                <p class="eyebrow">
+                    MY PROFILE
+                </p>
+
+                <h1>
+                    Your health record.
+                </h1>
+
+                <p>
+                    A simple overview of the information currently
+                    available to your Digital Twin.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             PROFILE HEADER
+             ================================================= -->
+
+        <section class="profile-header">
+
+
+            <div class="profile-person">
+
+                <div class="large-avatar">
+                    D
+                </div>
+
+
+                <div>
+
+                    <span class="small-label">
+                        PATIENT
+                    </span>
+
+                    <h2 id="profileName">
+                        Patient
+                    </h2>
+
+                    <p>
+                        Patient ID:
+                        <strong id="profileId">
+                            DEMO-001
+                        </strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-status">
+
+                <span class="status-dot"></span>
+
+                Digital Twin active
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             BASIC INFORMATION
+             ================================================= -->
+
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+
+                <div>
+
+                    <span class="small-label">
+                        BASIC INFORMATION
+                    </span>
+
+                    <h2>
+                        Patient details
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-info-grid">
+
+
+                <div class="profile-info">
+
+                    <span>
+                        Patient ID
+                    </span>
+
+                    <strong id="infoPatientId">
+                        DEMO-001
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-info">
+
+                    <span>
+                        Data source
+                    </span>
+
+                    <strong>
+                        Synthetic dataset
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-info">
+
+                    <span>
+                        Health records
+                    </span>
+
+                    <strong>
+                        Longitudinal
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-info">
+
+                    <span>
+                        Twin status
+                    </span>
+
+                    <strong class="active-text">
+                        Active
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CURRENT STATE
+             ================================================= -->
+
+        <section class="profile-section">
+
+
+            <div class="profile-section-heading">
+
+                <div>
+
+                    <span class="small-label">
+                        CURRENT STATE
+                    </span>
+
+                    <h2>
+                        What the Twin currently knows
+                    </h2>
+
+                </div>
+
+
+                <a href="dashboard.html"
+                   class="section-link">
+
+                    View overview →
+
+                </a>
+
+            </div>
+
+
+            <div class="profile-state-grid">
+
+
+                <div class="profile-state-item">
+
+                    <span>
+                        BMI
+                    </span>
+
+                    <strong id="bmiValue">
+                        --
+                    </strong>
+
+                    <small>
+                        kg/m²
+                    </small>
+
+                </div>
+
+
+                <div class="profile-state-item">
+
+                    <span>
+                        Total cholesterol
+                    </span>
+
+                    <strong id="cholesterolValue">
+                        --
+                    </strong>
+
+                    <small>
+                        mg/dL
+                    </small>
+
+                </div>
+
+
+                <div class="profile-state-item">
+
+                    <span>
+                        HDL
+                    </span>
+
+                    <strong id="hdlValue">
+                        --
+                    </strong>
+
+                    <small>
+                        mg/dL
+                    </small>
+
+                </div>
+
+
+                <div class="profile-state-item">
+
+                    <span>
+                        LDL
+                    </span>
+
+                    <strong id="ldlValue">
+                        --
+                    </strong>
+
+                    <small>
+                        mg/dL
+                    </small>
+
+                </div>
+
+
+                <div class="profile-state-item">
+
+                    <span>
+                        Triglycerides
+                    </span>
+
+                    <strong id="triglyceridesValue">
+                        --
+                    </strong>
+
+                    <small>
+                        mg/dL
+                    </small>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+<!-- =================================================
+     ADD HEALTH OBSERVATION
+     ================================================= -->
+
+<section class="profile-section">
+
+    <div class="profile-section-heading">
+
+        <div>
+            <span class="small-label">
+                NEW OBSERVATION
+            </span>
+
+            <h2>
+                Add health observation
+            </h2>
+
+            <p>
+                Add a new measurement to update the patient's
+                longitudinal health state.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="observation-form">
+
+        <div class="observation-field">
+
+            <label for="observationDate">
+                Observation date
+            </label>
+
+            <input
+                type="date"
+                id="observationDate"
+            >
+
+        </div>
+
+
+        <div class="observation-field">
+
+            <label for="observationBMI">
+                BMI
+            </label>
+
+            <input
+                type="number"
+                id="observationBMI"
+                step="0.1"
+                min="5"
+                max="80"
+                placeholder="e.g. 27.5"
+            >
+
+        </div>
+
+
+        <div class="observation-field">
+
+            <label for="observationCholesterol">
+                Total cholesterol
+            </label>
+
+            <input
+                type="number"
+                id="observationCholesterol"
+                step="0.1"
+                min="50"
+                max="500"
+                placeholder="mg/dL"
+            >
+
+        </div>
+
+
+        <div class="observation-field">
+
+            <label for="observationHDL">
+                HDL
+            </label>
+
+            <input
+                type="number"
+                id="observationHDL"
+                step="0.1"
+                min="10"
+                max="150"
+                placeholder="mg/dL"
+            >
+
+        </div>
+
+
+        <div class="observation-field">
+
+            <label for="observationLDL">
+                LDL
+            </label>
+
+            <input
+                type="number"
+                id="observationLDL"
+                step="0.1"
+                min="10"
+                max="400"
+                placeholder="mg/dL"
+            >
+
+        </div>
+
+
+        <div class="observation-field">
+
+            <label for="observationTriglycerides">
+                Triglycerides
+            </label>
+
+            <input
+                type="number"
+                id="observationTriglycerides"
+                step="0.1"
+                min="20"
+                max="1000"
+                placeholder="mg/dL"
+            >
+
+        </div>
+
+    </div>
+
+
+    <div class="observation-actions">
+
+        <button
+            type="button"
+            id="addObservationButton"
+            class="primary-button"
+        >
+            Add observation
+        </button>
+
+        <span
+            id="observationMessage"
+            class="observation-message"
+        ></span>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- OBSERVATION HISTORY                  -->
+<!-- ===================================== -->
+
+<section class="profile-section">
+
+    <div class="profile-section-heading">
+        <div>
+            <span class="small-label">
+                HEALTH HISTORY
+            </span>
+
+            <h2>Saved observations</h2>
+
+            <p>
+                Measurements recorded for this patient.
+            </p>
+        </div>
+    </div>
+
+    <div class="observation-history-container">
+
+        <table class="observation-history-table">
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>BMI</th>
+                    <th>Total cholesterol</th>
+                    <th>HDL</th>
+                    <th>LDL</th>
+                    <th>Triglycerides</th>
+                </tr>
+            </thead>
+
+            <tbody id="observationHistoryBody">
+
+                <tr>
+                    <td colspan="6">
+                        Loading observations...
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+        <!-- =================================================
+             TWIN INFORMATION
+             ================================================= -->
+
+        <section class="twin-information">
+
+
+            <div class="twin-info-main">
+
+                <span class="small-label">
+                    ABOUT YOUR DIGITAL TWIN
+                </span>
+
+                <h2>
+                    A state that changes
+                    with your history.
+                </h2>
+
+                <p>
+                    Your Digital Twin does not treat each measurement
+                    as an isolated value. New observations are combined
+                    with the previous patient state to create an
+                    adaptive representation of the patient's health.
+                </p>
+
+            </div>
+
+
+            <div class="twin-info-side">
+
+                <div class="info-row">
+
+                    <span>
+                        State updates
+                    </span>
+
+                    <strong id="stateUpdates">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div class="info-row">
+
+                    <span>
+                        Latest observation
+                    </span>
+
+                    <strong id="latestObservation">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div class="info-row">
+
+                    <span>
+                        State confidence
+                    </span>
+
+                    <strong id="stateConfidence">
+                        --
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DATA NOTICE
+             ================================================= -->
+
+        <section class="data-notice">
+
+            <div class="notice-symbol">
+                i
+            </div>
+
+            <div>
+
+                <strong>
+                    About this information
+                </strong>
+
+                <p>
+                    This application is a research prototype.
+                    The current demonstration uses synthetic
+                    healthcare records generated with Synthea.
+                    It is not intended for medical diagnosis or
+                    clinical decision-making.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+<script src="js/patient-session.js"></script>
+<script src="js/patient.js"></script>
+
+</body>
+
+</html>

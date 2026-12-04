@@ -1,0 +1,10 @@
+adaptive_bmi
+adaptive_total_cholesterol
+adaptive_hdl
+adaptive_ldl
+adaptive_triglycerides
+adaptive_delta_bmi
+adaptive_delta_total_cholesterol
+adaptive_delta_hdl
+adaptive_delta_ldl
+adaptive_delta_triglycerides

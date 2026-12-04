@@ -1,0 +1,490 @@
+/* =====================================================
+   MYHEALTH TWIN
+   Patient Profile
+   ===================================================== */
+
+
+/* ================= INTRO ================= */
+
+.profile-intro {
+    margin-bottom: 32px;
+}
+
+.profile-intro h1 {
+    color: #263b34;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 39px;
+
+    font-weight: 400;
+
+    letter-spacing: -1.2px;
+
+    line-height: 1;
+
+    margin-bottom: 11px;
+}
+
+.profile-intro > div > p:last-child {
+    color: #818b86;
+
+    font-size: 12px;
+}
+
+
+/* ================= PROFILE HEADER ================= */
+
+.profile-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e7e1;
+
+    border-radius: 14px;
+
+    margin-bottom: 30px;
+}
+
+.profile-person {
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+}
+
+.large-avatar {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dce9dd;
+
+    color: #55786d;
+
+    font-size: 20px;
+
+    font-weight: 600;
+}
+
+.profile-person h2 {
+    color: #3d5149;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    font-weight: 400;
+
+    margin: 3px 0;
+}
+
+.profile-person p {
+    color: #929c97;
+
+    font-size: 9px;
+}
+
+.profile-person p strong {
+    color: #65746d;
+
+    font-weight: 600;
+}
+
+.profile-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 12px;
+
+    border-radius: 20px;
+
+    background: #eef4ed;
+
+    color: #638174;
+
+    font-size: 9px;
+
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #6f967f;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.profile-section {
+    margin-bottom: 30px;
+}
+
+.profile-section-heading {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.profile-section-heading h2 {
+    color: #3d5149;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-top: 3px;
+}
+
+
+/* ================= INFO GRID ================= */
+
+.profile-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+.profile-info {
+    min-height: 105px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    padding: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e7e1;
+
+    border-radius: 11px;
+}
+
+.profile-info span {
+    color: #929c97;
+
+    font-size: 8px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+
+    font-weight: 600;
+}
+
+.profile-info strong {
+    color: #53645c;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.profile-info .active-text {
+    color: #55786d;
+}
+
+
+/* ================= STATE GRID ================= */
+
+.profile-state-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 10px;
+}
+
+.profile-state-item {
+    padding: 20px 17px;
+
+    background: #f1f5ee;
+
+    border: 1px solid #e1e9df;
+
+    border-radius: 11px;
+}
+
+.profile-state-item span {
+    display: block;
+
+    color: #7d8a83;
+
+    font-size: 9px;
+
+    line-height: 1.4;
+
+    min-height: 27px;
+}
+
+.profile-state-item strong {
+    color: #40584d;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    letter-spacing: -1px;
+
+    margin-top: 8px;
+}
+
+.profile-state-item small {
+    color: #9ba59f;
+
+    font-size: 8px;
+
+    margin-left: 3px;
+}
+
+
+/* ================= TWIN INFORMATION ================= */
+
+.twin-information {
+    display: grid;
+
+    grid-template-columns:
+        1.3fr 0.7fr;
+
+    gap: 50px;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 14px;
+
+    background: #315c50;
+
+    color: white;
+}
+
+.twin-info-main h2 {
+    max-width: 430px;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 29px;
+
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    margin: 6px 0 13px;
+}
+
+.twin-info-main p {
+    max-width: 560px;
+
+    color: #cfddd5;
+
+    font-size: 10px;
+
+    line-height: 1.8;
+}
+
+.twin-info-side {
+    align-self: center;
+
+    padding-left: 35px;
+
+    border-left: 1px solid #5b7c6e;
+}
+
+.info-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 11px 0;
+
+    border-bottom: 1px solid #527467;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-row span {
+    color: #b5cbc0;
+
+    font-size: 9px;
+}
+
+.info-row strong {
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+
+/* ================= NOTICE ================= */
+
+.data-notice {
+    display: flex;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #dfe5dc;
+
+    border-radius: 11px;
+
+    background: #f5f7f2;
+}
+
+.notice-symbol {
+    width: 23px;
+    height: 23px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e2ebe2;
+
+    color: #648174;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+}
+
+.data-notice strong {
+    display: block;
+
+    color: #64736c;
+
+    font-size: 10px;
+
+    margin-bottom: 3px;
+}
+
+.data-notice p {
+    max-width: 850px;
+
+    color: #929c97;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+
+    .profile-info-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .profile-state-grid {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .twin-information {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .twin-info-side {
+        padding-left: 0;
+
+        border-left: none;
+
+        border-top: 1px solid #5b7c6e;
+
+        padding-top: 20px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .profile-intro h1 {
+        font-size: 34px;
+    }
+
+    .profile-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    .profile-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-state-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .twin-information {
+        padding: 23px;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .profile-state-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

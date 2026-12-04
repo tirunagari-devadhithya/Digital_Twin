@@ -1,0 +1,705 @@
+/* =====================================================
+   MYHEALTH TWIN
+   Model Explanation
+   ===================================================== */
+
+
+/* ================= INTRO ================= */
+
+.explanation-intro {
+    margin-bottom: 32px;
+}
+
+.explanation-intro h1 {
+    color: #263b34;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 39px;
+
+    font-weight: 400;
+
+    letter-spacing: -1.2px;
+
+    line-height: 1;
+
+    margin-bottom: 12px;
+}
+
+.explanation-intro > p:last-child {
+    max-width: 650px;
+
+    color: #818b86;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* ================= FORECAST SUMMARY ================= */
+
+.forecast-summary-card {
+    display: grid;
+
+    grid-template-columns: 1fr auto;
+
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 25px 28px;
+
+    margin-bottom: 32px;
+
+    border-radius: 14px;
+
+    background: #315c50;
+
+    color: white;
+}
+
+.forecast-summary-left h2 {
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    font-weight: 400;
+
+    margin: 5px 0 6px;
+}
+
+.forecast-summary-left p {
+    color: #cfddd5;
+
+    font-size: 9px;
+}
+
+.forecast-summary-number {
+    text-align: right;
+
+    padding-left: 35px;
+
+    border-left: 1px solid #5b7c6e;
+}
+
+.forecast-summary-number strong {
+    display: block;
+
+    color: white;
+
+    font-size: 38px;
+
+    font-weight: 400;
+
+    letter-spacing: -1.5px;
+}
+
+.forecast-summary-number span {
+    color: #b4c9be;
+
+    font-size: 8px;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.explanation-section {
+    margin-bottom: 32px;
+}
+
+.section-heading {
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    color: #3d5149;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-top: 4px;
+}
+
+.section-heading p {
+    max-width: 620px;
+
+    color: #929c97;
+
+    font-size: 9px;
+
+    line-height: 1.7;
+
+    margin-top: 5px;
+}
+
+
+/* ================= FEATURE LIST ================= */
+
+.feature-explanation {
+
+    padding: 5px 22px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e3e7e1;
+
+    border-radius: 13px;
+}
+
+.feature-row {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1.15fr;
+
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 17px 0;
+
+    border-bottom:
+        1px solid #edf0eb;
+}
+
+.feature-row:last-child {
+    border-bottom: none;
+}
+
+
+/* ================= FEATURE INFO ================= */
+
+.feature-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.feature-icon {
+
+    width: 31px;
+    height: 31px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #eef4ed;
+
+    color: #55786d;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+.feature-info strong {
+
+    display: block;
+
+    color: #53635c;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+
+.feature-info span {
+
+    display: block;
+
+    color: #a0aaa4;
+
+    font-size: 8px;
+
+    margin-top: 3px;
+}
+
+
+/* ================= IMPACT ================= */
+
+.feature-impact {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 48px;
+
+    align-items: center;
+
+    gap: 13px;
+}
+
+.impact-track {
+
+    height: 6px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #edf0eb;
+}
+
+.impact-negative,
+.impact-positive {
+
+    height: 100%;
+
+    border-radius: 10px;
+}
+
+.impact-negative {
+
+    background: #8ca69a;
+}
+
+.impact-positive {
+
+    background: #b3a57f;
+}
+
+.feature-impact strong {
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    text-align: right;
+}
+
+.feature-impact .negative {
+
+    color: #688277;
+}
+
+.feature-impact .positive {
+
+    color: #927f55;
+}
+
+
+/* ================= READING SECTION ================= */
+
+.reading-section {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 45px;
+
+    align-items: center;
+
+    padding: 28px;
+
+    margin-bottom: 30px;
+
+    border-radius: 14px;
+
+    background: #f1f5ee;
+
+    border: 1px solid #e1e8df;
+}
+
+.reading-copy h2 {
+
+    color: #40574d;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    font-weight: 400;
+
+    margin: 6px 0 10px;
+}
+
+.reading-copy p {
+
+    max-width: 480px;
+
+    color: #87928c;
+
+    font-size: 9px;
+
+    line-height: 1.8;
+}
+
+
+/* ================= GUIDE ================= */
+
+.reading-guide {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.guide-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+}
+
+.guide-bar {
+
+    width: 5px;
+    height: 39px;
+
+    flex-shrink: 0;
+
+    border-radius: 5px;
+}
+
+.negative-bar {
+
+    background: #8ca69a;
+}
+
+.positive-bar {
+
+    background: #b3a57f;
+}
+
+.guide-item strong {
+
+    display: block;
+
+    color: #53635c;
+
+    font-size: 10px;
+
+    margin-bottom: 3px;
+}
+
+.guide-item p {
+
+    color: #969f9a;
+
+    font-size: 8px;
+}
+
+
+/* ================= TWIN EXPLANATION ================= */
+
+.twin-explanation {
+
+    display: grid;
+
+    grid-template-columns:
+        0.9fr 1.1fr;
+
+    gap: 45px;
+
+    align-items: center;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 14px;
+
+    background: #315c50;
+
+    color: white;
+}
+
+.twin-explanation-copy h2 {
+
+    max-width: 420px;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+
+    font-weight: 400;
+
+    line-height: 1.25;
+
+    margin: 6px 0 12px;
+}
+
+.twin-explanation-copy p {
+
+    max-width: 500px;
+
+    color: #cfddd5;
+
+    font-size: 9px;
+
+    line-height: 1.8;
+}
+
+
+/* ================= FLOW ================= */
+
+.twin-flow {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+}
+
+.flow-item {
+
+    width: 105px;
+    min-height: 105px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px;
+
+    text-align: center;
+
+    border-radius: 11px;
+
+    background: #416b5d;
+
+    border: 1px solid #608476;
+}
+
+.flow-item span {
+
+    color: #b8cdc2;
+
+    font-size: 7px;
+
+    margin-bottom: 6px;
+}
+
+.flow-item strong {
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    line-height: 1.3;
+}
+
+.flow-item.final {
+
+    background: #edf4ed;
+
+    border-color: #edf4ed;
+}
+
+.flow-item.final span {
+
+    color: #6d877a;
+}
+
+.flow-item.final strong {
+
+    color: #315c50;
+}
+
+.flow-symbol {
+
+    color: #b1c8bb;
+
+    font-size: 17px;
+}
+
+
+/* ================= NOTICE ================= */
+
+.explanation-notice {
+
+    display: flex;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    margin-bottom: 20px;
+
+    border:
+        1px solid #dfe5dc;
+
+    border-radius: 11px;
+
+    background: #f5f7f2;
+}
+
+.explanation-notice .notice-symbol {
+
+    width: 23px;
+    height: 23px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e2ebe2;
+
+    color: #648174;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+}
+
+.explanation-notice strong {
+
+    display: block;
+
+    color: #64736c;
+
+    font-size: 10px;
+
+    margin-bottom: 3px;
+}
+
+.explanation-notice p {
+
+    max-width: 900px;
+
+    color: #929c97;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= NEXT ================= */
+
+.explanation-next {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .reading-section,
+    .twin-explanation {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .twin-flow {
+
+        justify-content: flex-start;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .explanation-intro h1 {
+
+        font-size: 34px;
+    }
+
+    .forecast-summary-card {
+
+        grid-template-columns: 1fr;
+    }
+
+    .forecast-summary-number {
+
+        padding-left: 0;
+
+        padding-top: 15px;
+
+        border-left: none;
+
+        border-top:
+            1px solid #5b7c6e;
+
+        text-align: left;
+    }
+
+    .feature-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .reading-section,
+    .twin-explanation {
+
+        padding: 23px;
+    }
+
+    .twin-flow {
+
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 470px) {
+
+    .twin-flow {
+
+        gap: 5px;
+    }
+
+    .flow-item {
+
+        width: 82px;
+
+        min-height: 85px;
+    }
+
+    .flow-symbol {
+
+        font-size: 13px;
+    }
+
+}

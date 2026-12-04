@@ -1,0 +1,7 @@
+patient,scenario,feature_changed,original_value,scenario_value,baseline_probability,scenario_probability,probability_change
+03e64dcb-c240-448d-1adb-d13d5a73ec43,BMI +5%,adaptive_bmi,28.58,30.009,1.440227e-05,0.074008524,0.07399412
+03e64dcb-c240-448d-1adb-d13d5a73ec43,BMI -5%,adaptive_bmi,28.58,27.150999999999996,1.440227e-05,5.6489303e-06,-8.753339e-06
+03e64dcb-c240-448d-1adb-d13d5a73ec43,Total cholesterol +10%,adaptive_total_cholesterol,167.495,184.24450000000002,1.440227e-05,6.112836e-06,-8.289433e-06
+03e64dcb-c240-448d-1adb-d13d5a73ec43,Total cholesterol -10%,adaptive_total_cholesterol,167.495,150.74550000000002,1.440227e-05,7.4280497e-06,-6.97422e-06
+03e64dcb-c240-448d-1adb-d13d5a73ec43,Triglycerides +10%,adaptive_triglycerides,131.334,144.46740000000003,1.440227e-05,3.8613457e-06,-1.05409235e-05
+03e64dcb-c240-448d-1adb-d13d5a73ec43,Triglycerides -10%,adaptive_triglycerides,131.334,118.20060000000001,1.440227e-05,4.634924e-06,-9.767346e-06

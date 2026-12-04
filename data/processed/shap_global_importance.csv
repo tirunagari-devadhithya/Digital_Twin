@@ -1,0 +1,11 @@
+feature,mean_absolute_shap
+adaptive_bmi,6.2099423
+adaptive_delta_bmi,3.131149
+adaptive_triglycerides,0.8706211
+adaptive_hdl,0.6317876
+adaptive_total_cholesterol,0.5322994
+adaptive_ldl,0.46390787
+adaptive_delta_triglycerides,0.4000219
+adaptive_delta_ldl,0.36023813
+adaptive_delta_hdl,0.26050562
+adaptive_delta_total_cholesterol,0.19794719

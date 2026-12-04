@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Enter MyHealth Twin</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+
+
+<body class="login-page">
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="topbar">
+
+    <a href="index.html" class="brand">
+
+        <div class="brand-mark">
+            +
+        </div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Personal health companion</span>
+        </div>
+
+    </a>
+
+
+    <a href="index.html" class="back-home">
+        ← Back to home
+    </a>
+
+</header>
+
+
+
+<!-- ================= LOGIN AREA ================= -->
+
+<main class="login-container">
+
+
+    <section class="login-intro">
+
+        <p class="eyebrow">
+            YOUR HEALTH WORKSPACE
+        </p>
+
+        <h1>
+            Welcome back.
+        </h1>
+
+        <p>
+            Continue exploring your health journey,
+            current patient state and personalized
+            risk forecast.
+        </p>
+
+
+        <div class="login-note">
+
+            <div class="note-icon">
+                +
+            </div>
+
+            <div>
+
+                <strong>
+                    Research prototype
+                </strong>
+
+                <span>
+                    This platform currently uses
+                    synthetic healthcare data.
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= LOGIN CARD ================= -->
+
+    <section class="login-card">
+
+
+        <div class="card-heading">
+
+            <span class="small-label">
+                PATIENT ACCESS
+            </span>
+
+            <h2>
+                Enter your workspace
+            </h2>
+
+            <p>
+                Use your patient ID to continue.
+            </p>
+
+        </div>
+
+
+        <form id="loginForm">
+
+
+            <!-- PATIENT ID -->
+
+            <div class="form-group">
+
+                <label for="patientId">
+                    Patient ID
+                </label>
+
+                <div class="input-wrapper">
+
+                    <span class="input-icon">
+                        ID
+                    </span>
+
+                    <input
+                        type="text"
+                        id="patientId"
+                        name="patientId"
+                        placeholder="e.g. P001"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <small class="error-message"
+                       id="patientError">
+                </small>
+
+            </div>
+
+
+
+            <!-- ACCESS CODE -->
+
+            <div class="form-group">
+
+                <div class="label-row">
+
+                    <label for="accessCode">
+                        Access code
+                    </label>
+
+                    <span>
+                        Prototype
+                    </span>
+
+                </div>
+
+                <div class="input-wrapper">
+
+                    <span class="input-icon">
+                        •••
+                    </span>
+
+                    <input
+                        type="password"
+                        id="accessCode"
+                        name="accessCode"
+                        placeholder="Enter access code"
+                    >
+
+                </div>
+
+                <small class="error-message"
+                       id="codeError">
+                </small>
+
+            </div>
+
+
+
+            <!-- REMEMBER -->
+
+            <div class="form-options">
+
+                <label class="remember">
+
+                    <input
+                        type="checkbox"
+                        id="remember"
+                    >
+
+                    <span>
+                        Remember this device
+                    </span>
+
+                </label>
+
+            </div>
+
+
+
+            <!-- LOGIN BUTTON -->
+
+            <button
+                type="submit"
+                class="login-button">
+
+                Continue to my health
+                <span>→</span>
+
+            </button>
+
+
+            <div
+                class="form-message"
+                id="formMessage">
+            </div>
+
+        </form>
+
+
+
+        <!-- DIVIDER -->
+
+        <div class="divider">
+
+            <span>or</span>
+
+        </div>
+
+
+
+        <!-- DEMO -->
+
+        <button
+            type="button"
+            class="demo-button"
+            id="demoButton">
+
+            <span class="demo-icon">
+                ◇
+            </span>
+
+            Explore with a demo patient
+
+        </button>
+
+
+        <p class="demo-description">
+
+            No personal health information is required.
+            Demo data is synthetic.
+
+        </p>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="login-footer">
+
+    <span>
+        MyHealth Twin
+    </span>
+
+    <span>
+        Adaptive Patient-State Digital Twin
+    </span>
+
+    <span>
+        Research Prototype
+    </span>
+
+</footer>
+
+
+<script src="js/patient-session.js"></script>
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

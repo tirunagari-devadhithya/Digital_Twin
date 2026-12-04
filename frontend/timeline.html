@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MyHealth Twin | Health Journey</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/timeline.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+<!-- =====================================================
+     SIDEBAR
+     ===================================================== -->
+
+<aside class="sidebar">
+
+    <a href="dashboard.html" class="side-brand">
+
+        <div class="brand-mark">
+            +
+        </div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Health workspace</span>
+        </div>
+
+    </a>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            MY HEALTH
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html"
+               class="side-link">
+
+                <span class="side-icon">○</span>
+                Overview
+
+            </a>
+
+
+            <a href="patient.html"
+               class="side-link">
+
+                <span class="side-icon">□</span>
+                My profile
+
+            </a>
+
+
+            <a href="timeline.html"
+               class="side-link active">
+
+                <span class="side-icon">↗</span>
+                Health journey
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            UNDERSTAND
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="explanation.html"
+               class="side-link">
+
+                <span class="side-icon">?</span>
+                Why this forecast
+
+            </a>
+
+
+            <a href="simulation.html"
+               class="side-link">
+
+                <span class="side-icon">◇</span>
+                Explore a what-if
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="prototype-note">
+
+            <span class="note-small">
+                RESEARCH PROTOTYPE
+            </span>
+
+            <p>
+                Using synthetic healthcare data.
+            </p>
+
+        </div>
+
+
+        <a href="index.html"
+           class="logout-link">
+
+            ← Leave workspace
+
+        </a>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN
+     ===================================================== -->
+
+<main class="dashboard-main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <div class="mobile-brand">
+
+            <div class="brand-mark">
+                +
+            </div>
+
+            <strong>
+                MyHealth Twin
+            </strong>
+
+        </div>
+
+
+        <div class="patient-area">
+
+            <div class="patient-avatar">
+                D
+            </div>
+
+            <div>
+
+                <strong id="patientName">
+    Patient
+</strong>
+
+<span id="patientIdDisplay">
+    
+</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         CONTENT
+         ================================================= -->
+
+    <section class="dashboard-content">
+
+
+        <!-- PAGE INTRO -->
+
+        <div class="timeline-intro">
+
+            <div>
+
+                <p class="eyebrow">
+                    HEALTH JOURNEY
+                </p>
+
+                <h1>
+                    Your health, over time.
+                </h1>
+
+                <p>
+                    Follow how your measurements have changed
+                    and how each new observation contributes
+                    to your evolving patient state.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-summary">
+
+                <span>
+                    OBSERVATIONS
+                </span>
+
+                <strong>
+                    4
+                </strong>
+
+                <small>
+                    demo timeline
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             MAIN TIMELINE
+             ================================================= -->
+
+        <section class="journey-card">
+
+
+            <div class="journey-card-header">
+
+                <div>
+
+                    <span class="small-label">
+                        LONGITUDINAL RECORD
+                    </span>
+
+                    <h2>
+                        Patient state history
+                    </h2>
+
+                </div>
+
+
+                <span class="range-label">
+                    Jan 2024 — Mar 2025
+                </span>
+
+            </div>
+
+
+
+            <!-- HORIZONTAL JOURNEY -->
+
+            <div class="horizontal-journey">
+
+
+                <div class="journey-connector"></div>
+
+
+                <!-- EVENT 1 -->
+
+                <div class="journey-event">
+
+                    <div class="event-point">
+                        <span></span>
+                    </div>
+
+
+                    <div class="event-date">
+                        Jan 2024
+                    </div>
+
+
+                    <div class="event-card">
+
+                        <span class="event-type">
+                            BASELINE
+                        </span>
+
+                        <h3>
+                            First recorded state
+                        </h3>
+
+                        <div class="event-value">
+
+                            <strong>
+                                BMI 26.4
+                            </strong>
+
+                            <span>
+                                Cholesterol 180
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Initial measurements establish
+                            the patient's longitudinal baseline.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EVENT 2 -->
+
+                <div class="journey-event">
+
+                    <div class="event-point">
+                        <span></span>
+                    </div>
+
+
+                    <div class="event-date">
+                        May 2024
+                    </div>
+
+
+                    <div class="event-card">
+
+                        <span class="event-type">
+                            UPDATE
+                        </span>
+
+                        <h3>
+                            New measurements
+                        </h3>
+
+                        <div class="event-value">
+
+    <strong>
+        BMI ${formatNumber(state.bmi)}
+    </strong>
+
+    <span>
+        Total Cholesterol: ${formatNumber(state.total_cholesterol)}
+    </span>
+
+    <span>
+        HDL: ${formatNumber(state.hdl)}
+    </span>
+
+    <span>
+        LDL: ${formatNumber(state.ldl)}
+    </span>
+
+    <span>
+        Triglycerides: ${formatNumber(state.triglycerides)}
+    </span>
+
+</div>
+
+                        <p>
+                            New observations contribute to
+                            the updated patient state.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EVENT 3 -->
+
+                <div class="journey-event">
+
+                    <div class="event-point">
+                        <span></span>
+                    </div>
+
+
+                    <div class="event-date">
+                        Sep 2024
+                    </div>
+
+
+                    <div class="event-card">
+
+                        <span class="event-type">
+                            UPDATE
+                        </span>
+
+                        <h3>
+                            State evolves
+                        </h3>
+
+                        <div class="event-value">
+
+                            <strong>
+                                BMI 28.0
+                            </strong>
+
+                            <span>
+                                Cholesterol 190
+                            </span>
+
+                        </div>
+
+                        <p>
+                            The adaptive state incorporates
+                            the latest available history.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EVENT 4 -->
+
+                <div class="journey-event current">
+
+                    <div class="event-point">
+                        <span></span>
+                    </div>
+
+
+                    <div class="event-date">
+                        Mar 2025
+                    </div>
+
+
+                    <div class="event-card">
+
+                        <span class="event-type">
+                            CURRENT
+                        </span>
+
+                        <h3>
+                            Current patient state
+                        </h3>
+
+                        <div class="event-value">
+
+                            <strong>
+                                BMI 28.6
+                            </strong>
+
+                            <span>
+                                Cholesterol 167.5
+                            </span>
+
+                        </div>
+
+                        <p>
+                            This is the latest state available
+                            to the Digital Twin.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TRENDS
+             ================================================= -->
+
+        <section class="trend-section">
+
+
+            <div class="trend-header">
+
+                <div>
+
+                    <span class="small-label">
+                        MEASUREMENT TRENDS
+                    </span>
+
+                    <h2>
+                        How your markers changed
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="trend-grid">
+
+
+                <!-- BMI -->
+
+                <div class="trend-card">
+
+                    <div class="trend-card-top">
+
+                        <div>
+
+                            <span>
+                                BMI
+                            </span>
+
+                            <strong>
+                                28.6
+                            </strong>
+
+                        </div>
+
+                        <span class="trend-direction">
+                            ↗
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-chart bmi-chart">
+
+                        <div class="mini-grid">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <svg
+                            viewBox="0 0 300 90"
+                            preserveAspectRatio="none">
+
+                            <polyline
+                                points="
+                                0,65
+                                70,55
+                                140,45
+                                215,28
+                                300,18"
+                            />
+
+                            <circle
+                                cx="300"
+                                cy="18"
+                                r="4"
+                            />
+
+                        </svg>
+
+                    </div>
+
+
+                    <div class="trend-card-footer">
+
+                        <span>
+                            Jan 2024
+                        </span>
+
+                        <span>
+                            Mar 2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CHOLESTEROL -->
+
+                <div class="trend-card">
+
+                    <div class="trend-card-top">
+
+                        <div>
+
+                            <span>
+                                TOTAL CHOLESTEROL
+                            </span>
+
+                            <strong>
+                                167.5
+                            </strong>
+
+                        </div>
+
+                        <span class="trend-direction neutral">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-chart">
+
+                        <div class="mini-grid">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <svg
+                            viewBox="0 0 300 90"
+                            preserveAspectRatio="none">
+
+                            <polyline
+                                points="
+                                0,25
+                                70,32
+                                140,20
+                                215,40
+                                300,50"
+                            />
+
+                            <circle
+                                cx="300"
+                                cy="50"
+                                r="4"
+                            />
+
+                        </svg>
+
+                    </div>
+
+
+                    <div class="trend-card-footer">
+
+                        <span>
+                            Jan 2024
+                        </span>
+
+                        <span>
+                            Mar 2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- HDL -->
+
+                <div class="trend-card">
+
+                    <div class="trend-card-top">
+
+                        <div>
+
+                            <span>
+                                HDL
+                            </span>
+
+                            <strong>
+                                53.2
+                            </strong>
+
+                        </div>
+
+                        <span class="trend-direction neutral">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-chart">
+
+                        <div class="mini-grid">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <svg
+                            viewBox="0 0 300 90"
+                            preserveAspectRatio="none">
+
+                            <polyline
+                                points="
+                                0,42
+                                70,35
+                                140,39
+                                215,34
+                                300,30"
+                            />
+
+                            <circle
+                                cx="300"
+                                cy="30"
+                                r="4"
+                            />
+
+                        </svg>
+
+                    </div>
+
+
+                    <div class="trend-card-footer">
+
+                        <span>
+                            Jan 2024
+                        </span>
+
+                        <span>
+                            Mar 2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TRIGLYCERIDES -->
+
+                <div class="trend-card">
+
+                    <div class="trend-card-top">
+
+                        <div>
+
+                            <span>
+                                TRIGLYCERIDES
+                            </span>
+
+                            <strong>
+                                131.3
+                            </strong>
+
+                        </div>
+
+                        <span class="trend-direction neutral">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-chart">
+
+                        <div class="mini-grid">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <svg
+                            viewBox="0 0 300 90"
+                            preserveAspectRatio="none">
+
+                            <polyline
+                                points="
+                                0,30
+                                70,42
+                                140,34
+                                215,47
+                                300,40"
+                            />
+
+                            <circle
+                                cx="300"
+                                cy="40"
+                                r="4"
+                            />
+
+                        </svg>
+
+                    </div>
+
+
+                    <div class="trend-card-footer">
+
+                        <span>
+                            Jan 2024
+                        </span>
+
+                        <span>
+                            Mar 2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ADAPTIVE STATE EXPLANATION
+             ================================================= -->
+
+        <section class="adaptive-section">
+
+
+            <div class="adaptive-copy">
+
+                <span class="small-label">
+                    WHY THE TIMELINE MATTERS
+                </span>
+
+                <h2>
+                    The latest measurement
+                    is not the whole story.
+                </h2>
+
+                <p>
+                    The Digital Twin maintains an adaptive patient
+                    state by combining new measurements with the
+                    previous state. This allows the system to retain
+                    information from the patient's longitudinal history.
+                </p>
+
+
+                <a href="explanation.html"
+                   class="adaptive-link">
+
+                    See how the model uses this state →
+
+                </a>
+
+            </div>
+
+
+            <div class="adaptive-visual">
+
+
+                <div class="state-node">
+
+                    <span>
+                        Previous
+                    </span>
+
+                    <strong>
+                        State
+                    </strong>
+
+                </div>
+
+
+                <div class="state-arrow">
+                    +
+                </div>
+
+
+                <div class="state-node current-node">
+
+                    <span>
+                        New
+                    </span>
+
+                    <strong>
+                        Data
+                    </strong>
+
+                </div>
+
+
+                <div class="state-arrow">
+                    →
+                </div>
+
+
+                <div class="state-node final-node">
+
+                    <span>
+                        Updated
+                    </span>
+
+                    <strong>
+                        State
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- DATA NOTICE -->
+
+        <div class="data-notice">
+
+            <div class="notice-symbol">
+                i
+            </div>
+
+            <div>
+
+                <strong>
+                    About this timeline
+                </strong>
+
+                <p>
+                    The values shown here are demonstration values
+                    from the synthetic research dataset. The timeline
+                    will use the actual patient records after the
+                    frontend is connected to the Flask backend.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+</main>
+
+<script src="js/patient-session.js"></script>
+<script src="js/timeline.js"></script>
+
+</body>
+
+</html>

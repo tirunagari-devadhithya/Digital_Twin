@@ -1,0 +1,10 @@
+experiment,model,accuracy,precision,recall,f1,auroc,auprc
+Main,Logistic Regression,0.898,0.159,1.0,0.2743,0.9637,0.202
+Main,Random Forest,0.9813,0.5106,0.7742,0.6154,0.9856,0.57
+Main,XGBoost,0.9776,0.4419,0.6129,0.5135,0.9766,0.6925
+Main,Digital Twin + Random Forest,0.9739,0.4035,0.7419,0.5227,0.9723,0.3505
+Main,Digital Twin + XGBoost,0.9776,0.449,0.7097,0.55,0.9798,0.4402
+BMI Ablation,BMI-Ablated Logistic Regression,0.5112,0.0228,0.5806,0.0438,0.5378,0.0198
+BMI Ablation,BMI-Ablated Random Forest,0.9789,0.0,0.0,0.0,0.5237,0.0216
+BMI Ablation,BMI-Ablated XGBoost,0.9714,0.0,0.0,0.0,0.5519,0.0247
+BMI Ablation,BMI-Ablated Digital Twin + XGBoost,0.9502,0.0,0.0,0.0,0.4917,0.0202

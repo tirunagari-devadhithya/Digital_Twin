@@ -1,0 +1,823 @@
+/* =====================================================
+   MYHEALTH TWIN
+   Health Journey
+   ===================================================== */
+
+
+/* ================= INTRO ================= */
+
+.timeline-intro {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 38px;
+}
+
+.timeline-intro h1 {
+
+    color: #263b34;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 39px;
+
+    font-weight: 400;
+
+    letter-spacing: -1.2px;
+
+    line-height: 1;
+
+    margin-bottom: 11px;
+}
+
+.timeline-intro > div:first-child > p:last-child {
+
+    max-width: 590px;
+
+    color: #818b86;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* ================= SUMMARY ================= */
+
+.timeline-summary {
+
+    min-width: 105px;
+
+    padding-left: 20px;
+
+    border-left: 1px solid #dfe4de;
+}
+
+.timeline-summary span {
+
+    display: block;
+
+    color: #9aa39e;
+
+    font-size: 7px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.timeline-summary strong {
+
+    display: block;
+
+    color: #55786d;
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+    margin-top: 2px;
+}
+
+.timeline-summary small {
+
+    color: #a0a9a4;
+
+    font-size: 8px;
+}
+
+
+/* ================= JOURNEY CARD ================= */
+
+.journey-card {
+
+    padding: 27px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e7e1;
+
+    border-radius: 14px;
+
+    margin-bottom: 32px;
+
+    overflow: hidden;
+}
+
+.journey-card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 42px;
+}
+
+.journey-card-header h2 {
+
+    color: #3d5149;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-top: 3px;
+}
+
+.range-label {
+
+    color: #a0aaa4;
+
+    font-size: 8px;
+}
+
+
+/* ================= HORIZONTAL JOURNEY ================= */
+
+.horizontal-journey {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 17px;
+
+    padding-top: 3px;
+}
+
+.journey-connector {
+
+    position: absolute;
+
+    top: 9px;
+
+    left: 8%;
+
+    right: 8%;
+
+    height: 1px;
+
+    background: #d8e0d9;
+
+    z-index: 0;
+}
+
+.journey-event {
+
+    position: relative;
+
+    z-index: 2;
+
+    padding-top: 35px;
+}
+
+.event-point {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 19px;
+
+    height: 19px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    border: 1px solid #a8b9ae;
+}
+
+.event-point span {
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #86a193;
+}
+
+.journey-event.current .event-point {
+
+    border-color: #315c50;
+
+    background: #315c50;
+}
+
+.journey-event.current .event-point span {
+
+    background: white;
+}
+
+
+/* ================= EVENT DATE ================= */
+
+.event-date {
+
+    color: #8c9892;
+
+    font-size: 9px;
+
+    margin-bottom: 9px;
+}
+
+
+/* ================= EVENT CARD ================= */
+
+.event-card {
+
+    min-height: 205px;
+
+    padding: 17px;
+
+    border-radius: 10px;
+
+    background: #f8faf7;
+
+    border: 1px solid #e7ebe5;
+}
+
+.journey-event.current .event-card {
+
+    background: #eef4ed;
+
+    border-color: #d7e4d8;
+}
+
+.event-type {
+
+    display: inline-block;
+
+    color: #799187;
+
+    font-size: 7px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 7px;
+}
+
+.journey-event.current .event-type {
+
+    color: #55786d;
+}
+
+.event-card h3 {
+
+    color: #506158;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    margin-bottom: 13px;
+}
+
+.event-value {
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #e5e9e3;
+
+    margin-bottom: 11px;
+}
+
+.event-value strong {
+
+    color: #40594e;
+
+    font-size: 17px;
+
+    font-weight: 500;
+}
+
+.event-value span {
+
+    color: #929c97;
+
+    font-size: 8px;
+
+    margin-top: 2px;
+}
+
+.event-value span {
+    color: #929c97;
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.event-value strong {
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.event-value {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e9e3;
+    margin-bottom: 11px;
+}
+
+.event-value strong {
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.event-value span {
+    color: #929c97;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+.event-card p {
+    color: #929c97;
+    font-size: 10px;
+    line-height: 1.6;
+}
+/* ================= TREND SECTION ================= */
+
+.trend-section {
+
+    margin-bottom: 32px;
+}
+
+.trend-header {
+
+    margin-bottom: 17px;
+}
+
+.trend-header h2 {
+
+    color: #3d5149;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-top: 3px;
+}
+
+
+/* ================= TREND GRID ================= */
+
+.trend-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 10px;
+}
+
+.trend-card {
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e7e1;
+
+    border-radius: 11px;
+}
+
+.trend-card-top {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+}
+
+.trend-card-top > div > span {
+
+    display: block;
+
+    color: #909a94;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.7px;
+
+    margin-bottom: 3px;
+}
+
+.trend-card-top strong {
+
+    color: #40574d;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    letter-spacing: -1px;
+}
+
+.trend-direction {
+
+    width: 26px;
+    height: 26px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eef4ed;
+
+    color: #55786d;
+
+    font-size: 13px;
+}
+
+.trend-direction.neutral {
+
+    background: #f3f5f1;
+
+    color: #849089;
+}
+
+
+/* ================= MINI CHART ================= */
+
+.mini-chart {
+
+    position: relative;
+
+    height: 90px;
+
+    margin-top: 15px;
+
+    overflow: hidden;
+}
+
+.mini-grid {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+}
+
+.mini-grid i {
+
+    display: block;
+
+    width: 100%;
+
+    height: 1px;
+
+    background: #edf0eb;
+}
+
+.mini-chart svg {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: visible;
+}
+
+.mini-chart polyline {
+
+    fill: none;
+
+    stroke: #739788;
+
+    stroke-width: 2.5;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+.mini-chart circle {
+
+    fill: #315c50;
+
+    stroke: white;
+
+    stroke-width: 2;
+}
+
+
+/* ================= TREND FOOTER ================= */
+
+.trend-card-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #edf0eb;
+
+    color: #a0a9a4;
+
+    font-size: 8px;
+}
+
+
+/* ================= ADAPTIVE SECTION ================= */
+
+.adaptive-section {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 50px;
+
+    align-items: center;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 14px;
+
+    background: #315c50;
+
+    color: white;
+}
+
+.adaptive-copy h2 {
+
+    max-width: 480px;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+
+    font-weight: 400;
+
+    line-height: 1.25;
+
+    margin: 6px 0 13px;
+}
+
+.adaptive-copy p {
+
+    max-width: 520px;
+
+    color: #cfddd5;
+
+    font-size: 10px;
+
+    line-height: 1.8;
+
+    margin-bottom: 16px;
+}
+
+.adaptive-link {
+
+    color: #e0ebe4;
+
+    font-size: 9px;
+
+    font-weight: 600;
+}
+
+
+/* ================= STATE VISUAL ================= */
+
+.adaptive-visual {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+}
+
+.state-node {
+
+    width: 85px;
+    height: 85px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #416b5d;
+
+    border: 1px solid #608476;
+
+    text-align: center;
+}
+
+.state-node span {
+
+    color: #b8cdc2;
+
+    font-size: 7px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+}
+
+.state-node strong {
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    margin-top: 2px;
+}
+
+.current-node {
+
+    background: #50796a;
+}
+
+.final-node {
+
+    background: #edf4ed;
+
+    border-color: #edf4ed;
+}
+
+.final-node span {
+
+    color: #6f897c;
+}
+
+.final-node strong {
+
+    color: #315c50;
+}
+
+.state-arrow {
+
+    color: #a9c2b5;
+
+    font-size: 17px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1050px) {
+
+    .horizontal-journey {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        row-gap: 30px;
+    }
+
+    .journey-connector {
+
+        display: none;
+    }
+
+    .event-card {
+
+        min-height: 185px;
+    }
+
+    .adaptive-section {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .timeline-intro {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .timeline-intro h1 {
+
+        font-size: 34px;
+    }
+
+    .timeline-summary {
+
+        padding-left: 0;
+
+        border-left: none;
+
+        border-top: 1px solid #dfe4de;
+
+        padding-top: 12px;
+    }
+
+    .journey-card {
+
+        padding: 20px;
+    }
+
+    .horizontal-journey {
+
+        grid-template-columns: 1fr;
+    }
+
+    .event-card {
+
+        min-height: auto;
+    }
+
+    .trend-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .adaptive-section {
+
+        padding: 23px;
+    }
+
+    .adaptive-visual {
+
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 430px) {
+
+    .adaptive-visual {
+
+        gap: 5px;
+    }
+
+    .state-node {
+
+        width: 72px;
+        height: 72px;
+    }
+
+}

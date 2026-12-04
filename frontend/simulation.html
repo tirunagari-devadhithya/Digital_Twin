@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MyHealth Twin | What-If Simulation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/simulation.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+<!-- =====================================================
+     SIDEBAR
+     ===================================================== -->
+
+<aside class="sidebar">
+
+    <a href="dashboard.html" class="side-brand">
+
+        <div class="brand-mark">
+            +
+        </div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Health workspace</span>
+        </div>
+
+    </a>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            MY HEALTH
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html"
+               class="side-link">
+
+                <span class="side-icon">○</span>
+                Overview
+
+            </a>
+
+
+            <a href="patient.html"
+               class="side-link">
+
+                <span class="side-icon">□</span>
+                My profile
+
+            </a>
+
+
+            <a href="timeline.html"
+               class="side-link">
+
+                <span class="side-icon">↗</span>
+                Health journey
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            UNDERSTAND
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="explanation.html"
+               class="side-link">
+
+                <span class="side-icon">?</span>
+                Why this forecast
+
+            </a>
+
+
+            <a href="simulation.html"
+               class="side-link active">
+
+                <span class="side-icon">◇</span>
+                Explore a what-if
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="prototype-note">
+
+            <span class="note-small">
+                RESEARCH PROTOTYPE
+            </span>
+
+            <p>
+                Using synthetic healthcare data.
+            </p>
+
+        </div>
+
+
+        <a href="index.html"
+           class="logout-link">
+
+            ← Leave workspace
+
+        </a>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN
+     ===================================================== -->
+
+<main class="dashboard-main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <div class="mobile-brand">
+
+            <div class="brand-mark">
+                +
+            </div>
+
+            <strong>
+                MyHealth Twin
+            </strong>
+
+        </div>
+
+
+        <div class="patient-area">
+
+            <div class="patient-avatar">
+                D
+            </div>
+
+            <div>
+
+                <strong id="patientName">
+    Patient
+</strong>
+
+<span id="patientIdDisplay">
+    --
+</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         CONTENT
+         ================================================= -->
+
+    <section class="dashboard-content">
+
+
+        <!-- INTRO -->
+
+        <div class="simulation-intro">
+
+            <div>
+
+                <p class="eyebrow">
+                    DIGITAL TWIN SIMULATION
+                </p>
+
+                <h1>
+                    Explore a different possibility.
+                </h1>
+
+                <p>
+                    Adjust selected patient-state values and see
+                    how the trained model responds to the simulated
+                    change.
+                </p>
+
+            </div>
+
+
+            <div class="simulation-label">
+
+                <span>
+                    SCENARIO
+                </span>
+
+                <strong>
+                    What-if
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             SIMULATOR
+             ================================================= -->
+
+        <section class="simulator">
+
+
+            <!-- ================= CONTROLS ================= -->
+
+            <div class="simulator-controls">
+
+
+                <div class="simulator-heading">
+
+                    <span class="small-label">
+                        ADJUST PATIENT STATE
+                    </span>
+
+                    <h2>
+                        Change one variable
+                    </h2>
+
+                    <p>
+                        These controls create a hypothetical model
+                        scenario. They do not modify the patient's
+                        underlying health record.
+                    </p>
+
+                </div>
+
+
+
+                <!-- BMI -->
+
+                <div class="slider-control">
+
+                    <div class="slider-heading">
+
+                        <div>
+
+                            <span>
+                                BMI
+                            </span>
+
+                            <small>
+                                kg/m²
+                            </small>
+
+                        </div>
+
+                        <strong id="bmiDisplay">
+                            --
+                        </strong>
+
+                    </div>
+
+
+                    <input
+                        type="range"
+                        id="bmiSlider"
+                         min="20"
+                         max="35"
+                         step="0.01"
+                         value="28.58"
+                    >
+
+
+                    <div class="slider-range">
+
+                        <span>
+                            20
+                        </span>
+
+                        <span>
+                            35
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CHOLESTEROL -->
+
+                <div class="slider-control">
+
+                    <div class="slider-heading">
+
+                        <div>
+
+                            <span>
+                                Total cholesterol
+                            </span>
+
+                            <small>
+                                mg/dL
+                            </small>
+
+                        </div>
+
+                        <strong id="cholesterolDisplay">
+                            --
+                        </strong>
+
+                    </div>
+
+
+                    <input
+    type="range"
+    id="cholesterolSlider"
+    min="120"
+    max="260"
+    step="0.01"
+    value="167.495"
+>
+
+
+                    <div class="slider-range">
+
+                        <span>
+                            120
+                        </span>
+
+                        <span>
+                            260
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TRIGLYCERIDES -->
+
+                <div class="slider-control">
+
+                    <div class="slider-heading">
+
+                        <div>
+
+                            <span>
+                                Triglycerides
+                            </span>
+
+                            <small>
+                                mg/dL
+                            </small>
+
+                        </div>
+
+                        <strong id="triglyceridesDisplay">
+                            --
+                        </strong>
+
+                    </div>
+
+
+                   <input
+    type="range"
+    id="triglyceridesSlider"
+    min="60"
+    max="300"
+    step="0.01"
+    value="131.334"
+>
+
+
+                    <div class="slider-range">
+
+                        <span>
+                            60
+                        </span>
+
+                        <span>
+                            300
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- RESET -->
+
+                <button
+                    type="button"
+                    class="reset-button"
+                    id="resetSimulation">
+
+                    Reset to current state
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= RESULT ================= -->
+
+            <div class="simulation-result">
+
+
+                <div class="result-label">
+
+                    <span>
+                        MODEL RESPONSE
+                    </span>
+
+                    <small>
+                        365-day forecast
+                    </small>
+
+                </div>
+
+
+                <div class="result-probability">
+
+                    <span>
+                        Estimated probability
+                    </span>
+
+                    <strong id="riskValue">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <!-- CHANGE -->
+
+                <div class="result-change">
+
+                    <span>
+                        Change from baseline
+                    </span>
+
+                    <strong
+                        id="riskChange"
+                        class="neutral">
+
+                        --
+
+                    </strong>
+
+                </div>
+
+
+                <!-- RESULT LINE -->
+
+                <div class="result-line">
+
+                    <div
+                        class="result-line-fill"
+                        id="riskBar">
+                    </div>
+
+                </div>
+
+
+                <p class="result-description"
+                   id="resultDescription">
+
+                    Loading the Digital Twin model...
+
+                </p>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             COMPARISON
+             ================================================= -->
+
+        <section class="comparison-section">
+
+
+            <div class="section-heading">
+
+                <span class="small-label">
+                    SCENARIO COMPARISON
+                </span>
+
+                <h2>
+                    Baseline vs simulated state
+                </h2>
+
+            </div>
+
+
+            <div class="comparison-grid">
+
+
+                <!-- BMI -->
+
+                <div class="comparison-item">
+
+                    <span>
+                        BMI
+                    </span>
+
+                    <div class="comparison-values">
+
+                        <div>
+
+                            <small>
+                                Baseline
+                            </small>
+
+                            <strong id="baselineBMI">
+                                --
+                            </strong>
+
+                        </div>
+
+
+                        <span class="comparison-arrow">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <small>
+                                Scenario
+                            </small>
+
+                            <strong id="compareBMI">
+                                --
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CHOLESTEROL -->
+
+                <div class="comparison-item">
+
+                    <span>
+                        TOTAL CHOLESTEROL
+                    </span>
+
+                    <div class="comparison-values">
+
+                        <div>
+
+                            <small>
+                                Baseline
+                            </small>
+
+                            <strong id="baselineCholesterol">
+                                --
+                            </strong>
+
+                        </div>
+
+
+                        <span class="comparison-arrow">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <small>
+                                Scenario
+                            </small>
+
+                            <strong id="compareCholesterol">
+                                --
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TRIGLYCERIDES -->
+
+                <div class="comparison-item">
+
+                    <span>
+                        TRIGLYCERIDES
+                    </span>
+
+                    <div class="comparison-values">
+
+                        <div>
+
+                            <small>
+                                Baseline
+                            </small>
+
+                            <strong id="baselineTriglycerides">
+                                --
+                            </strong>
+
+                        </div>
+
+
+                        <span class="comparison-arrow">
+                            →
+                        </span>
+
+
+                        <div>
+
+                            <small>
+                                Scenario
+                            </small>
+
+                            <strong id="compareTriglycerides">
+                                --
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             HOW IT WORKS
+             ================================================= -->
+
+        <section class="simulation-explanation">
+
+
+            <div class="simulation-explanation-copy">
+
+                <span class="small-label">
+                    HOW THE SIMULATION WORKS
+                </span>
+
+                <h2>
+                    Change the state.
+                    Observe the model.
+                </h2>
+
+                <p>
+                    The simulator takes the current Digital Twin
+                    representation and creates a hypothetical
+                    modified state. The forecasting model then
+                    produces a new probability for that scenario.
+                </p>
+
+            </div>
+
+
+            <div class="simulation-flow">
+
+
+                <div class="simulation-node">
+
+                    <span>
+                        01
+                    </span>
+
+                    <strong>
+                        Current
+                        state
+                    </strong>
+
+                </div>
+
+
+                <div class="simulation-arrow">
+                    →
+                </div>
+
+
+                <div class="simulation-node">
+
+                    <span>
+                        02
+                    </span>
+
+                    <strong>
+                        Simulated
+                        change
+                    </strong>
+
+                </div>
+
+
+                <div class="simulation-arrow">
+                    →
+                </div>
+
+
+                <div class="simulation-node final">
+
+                    <span>
+                        03
+                    </span>
+
+                    <strong>
+                        Model
+                        response
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             NOTICE
+             ================================================= -->
+
+        <section class="simulation-notice">
+
+            <div class="notice-symbol">
+                i
+            </div>
+
+            <div>
+
+                <strong>
+                    Important
+                </strong>
+
+                <p>
+                    What-if results are model-based hypothetical
+                    scenarios. They are not causal estimates,
+                    medical predictions, diagnoses, or treatment
+                    recommendations. The current prototype uses
+                    synthetic healthcare data.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+<script src="js/patient-session.js"></script>
+<script src="js/simulation.js"></script>
+
+</body>
+
+</html>

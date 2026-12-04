@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MyHealth Twin | Overview</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+<!-- =====================================================
+     SIDEBAR
+     ===================================================== -->
+
+<aside class="sidebar">
+
+    <a href="dashboard.html" class="side-brand">
+
+        <div class="brand-mark">
+            +
+        </div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Health workspace</span>
+        </div>
+
+    </a>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            MY HEALTH
+        </span>
+
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html"
+               class="side-link active">
+
+                <span class="side-icon">○</span>
+
+                Overview
+
+            </a>
+
+
+            <a href="patient.html"
+               class="side-link">
+
+                <span class="side-icon">□</span>
+
+                My profile
+
+            </a>
+
+
+            <a href="timeline.html"
+               class="side-link">
+
+                <span class="side-icon">↗</span>
+
+                Health journey
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            UNDERSTAND
+        </span>
+
+
+        <nav class="side-nav">
+
+            <a href="explanation.html"
+               class="side-link">
+
+                <span class="side-icon">?</span>
+
+                Why this forecast
+
+            </a>
+
+
+            <a href="simulation.html"
+               class="side-link">
+
+                <span class="side-icon">◇</span>
+
+                Explore a what-if
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+
+    <div class="sidebar-bottom">
+
+        <div class="prototype-note">
+
+            <span class="note-small">
+                RESEARCH PROTOTYPE
+            </span>
+
+            <p>
+                Using synthetic healthcare data.
+            </p>
+
+        </div>
+
+
+        <a href="index.html"
+           class="logout-link">
+
+            ← Leave workspace
+
+        </a>
+
+    </div>
+
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN AREA
+     ===================================================== -->
+
+<main class="dashboard-main">
+
+
+    <!-- ================= TOPBAR ================= -->
+
+    <header class="dashboard-topbar">
+
+
+        <div class="mobile-brand">
+
+            <div class="brand-mark">
+                +
+            </div>
+
+            <strong>
+                MyHealth Twin
+            </strong>
+
+        </div>
+
+
+        <div class="patient-area">
+
+            <div class="patient-avatar" id="patientAvatar">
+    P
+</div>
+
+<div>
+
+    <strong id="patientName">
+        Patient
+    </strong>
+
+    <span id="patientIdDisplay">
+        --
+    </span>
+
+</div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= CONTENT ================= -->
+
+    <section class="dashboard-content">
+
+
+        <!-- ================= INTRO ================= -->
+
+        <div class="dashboard-intro">
+
+            <div>
+
+                <p class="eyebrow">
+                    YOUR HEALTH TODAY
+                </p>
+
+                <h1>
+                    Good morning.
+                </h1>
+
+                <p>
+                    Here's a look at your current health state
+                    and how it has been changing over time.
+                </p>
+
+            </div>
+
+
+            <div class="last-update">
+
+                <span>
+                    LAST UPDATED
+                </span>
+
+                <strong id="lastUpdated">
+                    10 Mar 2025
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CURRENT STATE
+             ================================================= -->
+
+        <section class="state-section">
+
+
+            <div class="section-top">
+
+                <div>
+
+                    <span class="small-label">
+                        CURRENT PATIENT STATE
+                    </span>
+
+                    <h2>
+                        Where you are now
+                    </h2>
+
+                </div>
+
+
+                <span class="state-status">
+
+                    <i></i>
+
+                    State updated
+
+                </span>
+
+            </div>
+
+
+
+            <div class="state-layout">
+
+
+                <!-- Main state -->
+
+                <div class="state-summary">
+
+                    <div class="state-number">
+
+                        <span>
+                            BMI
+                        </span>
+
+                        <strong id="bmiValue">
+                            28.6
+                        </strong>
+
+                    </div>
+
+
+                    <div class="state-description">
+
+                        <span class="state-tag">
+                            Current state
+                        </span>
+
+                        <h3>
+                            Your recent measurements
+                            are being tracked over time.
+                        </h3>
+
+                        <p>
+                            Your current state combines recent
+                            measurements with information from
+                            your previous health history.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- State confidence -->
+
+                <div class="state-confidence">
+
+                    <div class="confidence-heading">
+
+                        <span>
+                            STATE CONFIDENCE
+                        </span>
+
+                        <strong>
+
+                            <span id="confidenceValue">
+                                86
+                            </span>%
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="confidence-track">
+
+                        <div
+                            class="confidence-progress"
+                            style="width: 86%;">
+                        </div>
+
+                    </div>
+
+
+                    <p>
+                        Based on the number of available
+                        longitudinal health updates.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MEASUREMENTS
+             ================================================= -->
+
+        <section class="measurements-section">
+
+
+            <div class="section-top">
+
+                <div>
+
+                    <span class="small-label">
+                        RECENT MEASUREMENTS
+                    </span>
+
+                    <h2>
+                        Your health markers
+                    </h2>
+
+                </div>
+
+
+                <a href="timeline.html"
+                   class="section-link">
+
+                    View journey →
+
+                </a>
+
+            </div>
+
+
+
+            <div class="health-grid">
+
+
+                <div class="health-marker">
+
+                    <div class="marker-header">
+
+                        <span>
+                            BMI
+                        </span>
+
+                        <span class="marker-symbol">
+                            ●
+                        </span>
+
+                    </div>
+
+                    <strong id="metricBMI">
+                        28.6
+                    </strong>
+
+                    <span class="unit">
+                        kg/m²
+                    </span>
+
+                    <div class="marker-footer">
+                        Current measurement
+                    </div>
+
+                </div>
+
+
+
+                <div class="health-marker">
+
+                    <div class="marker-header">
+
+                        <span>
+                            TOTAL CHOLESTEROL
+                        </span>
+
+                        <span class="marker-symbol">
+                            ●
+                        </span>
+
+                    </div>
+
+                    <strong id="metricCholesterol">
+                        167.5
+                    </strong>
+
+                    <span class="unit">
+                        mg/dL
+                    </span>
+
+                    <div class="marker-footer">
+                        Current measurement
+                    </div>
+
+                </div>
+
+
+
+                <div class="health-marker">
+
+                    <div class="marker-header">
+
+                        <span>
+                            HDL
+                        </span>
+
+                        <span class="marker-symbol">
+                            ●
+                        </span>
+
+                    </div>
+
+                    <strong id="metricHDL">
+                        53.2
+                    </strong>
+
+                    <span class="unit">
+                        mg/dL
+                    </span>
+
+                    <div class="marker-footer">
+                        Current measurement
+                    </div>
+
+                </div>
+
+
+
+                <div class="health-marker">
+
+                    <div class="marker-header">
+
+                        <span>
+                            LDL
+                        </span>
+
+                        <span class="marker-symbol">
+                            ●
+                        </span>
+
+                    </div>
+
+                    <strong id="metricLDL">
+                        88.0
+                    </strong>
+
+                    <span class="unit">
+                        mg/dL
+                    </span>
+
+                    <div class="marker-footer">
+                        Current measurement
+                    </div>
+
+                </div>
+
+
+
+                <div class="health-marker wide">
+
+                    <div class="marker-header">
+
+                        <span>
+                            TRIGLYCERIDES
+                        </span>
+
+                        <span class="marker-symbol">
+                            ●
+                        </span>
+
+                    </div>
+
+                    <strong id="metricTriglycerides">
+                        131.3
+                    </strong>
+
+                    <span class="unit">
+                        mg/dL
+                    </span>
+
+                    <div class="marker-footer">
+                        Current measurement
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             JOURNEY PREVIEW
+             ================================================= -->
+
+        <section class="journey-preview">
+
+
+            <div class="section-top">
+
+                <div>
+
+                    <span class="small-label">
+                        LONGITUDINAL VIEW
+                    </span>
+
+                    <h2>
+                        Your health journey
+                    </h2>
+
+                </div>
+
+
+                <a href="timeline.html"
+                   class="section-link">
+
+                    Open full journey →
+
+                </a>
+
+            </div>
+
+
+
+            <div class="journey-chart">
+
+
+                <div class="chart-y">
+
+                    <span>
+                        30
+                    </span>
+
+                    <span>
+                        28
+                    </span>
+
+                    <span>
+                        26
+                    </span>
+
+                    <span>
+                        24
+                    </span>
+
+                </div>
+
+
+                <div class="chart-area">
+
+                    <div class="chart-lines">
+
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+
+                    </div>
+
+
+                    <svg
+                        class="health-line"
+                        viewBox="0 0 700 180"
+                        preserveAspectRatio="none">
+
+                        <polyline
+                            points="
+                            0,135
+                            150,115
+                            300,91
+                            450,70
+                            600,55
+                            700,48"
+                        />
+
+                        <circle
+                            cx="700"
+                            cy="48"
+                            r="5"
+                        />
+
+                    </svg>
+
+
+                    <div class="chart-x">
+
+                        <span>
+                            Jan 2024
+                        </span>
+
+                        <span>
+                            May
+                        </span>
+
+                        <span>
+                            Sep
+                        </span>
+
+                        <span>
+                            Jan 2025
+                        </span>
+
+                        <span>
+                            Mar 2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="chart-caption">
+
+                <span>
+                    BMI trend across available measurements
+                </span>
+
+                <span>
+                    Current:
+                    <strong id="chartCurrentBMI">
+                        28.6
+                    </strong>
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FORECAST
+             ================================================= -->
+
+        <section class="forecast-section">
+
+
+            <div class="forecast-copy">
+
+                <span class="small-label">
+                    MODEL FORECAST
+                </span>
+
+                <h2>
+                    Looking ahead
+                </h2>
+
+                <p>
+                    Based on the current synthetic patient state,
+                    the model estimates the probability of an
+                    obesity diagnosis within the next 365 days.
+                </p>
+
+
+                <div class="forecast-actions">
+
+                    <a href="explanation.html"
+                       class="main-button">
+
+                        Why this forecast →
+
+                    </a>
+
+                    <a href="simulation.html"
+                       class="outline-button">
+
+                        Explore what-if
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="forecast-value">
+
+                <span>
+                    MODEL-ESTIMATED RISK
+                </span>
+
+                <!-- REAL XGBOOST RESULT -->
+
+                <strong id="riskProbability">
+                    --
+                </strong>
+
+                <small id="riskModelStatus">
+                    Loading Digital Twin model...
+                </small>
+
+            </div>
+
+        </section>
+
+
+
+    </section>
+
+</main>
+
+
+<script src="js/patient-session.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

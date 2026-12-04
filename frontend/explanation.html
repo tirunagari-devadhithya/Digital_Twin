@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MyHealth Twin | Why This Forecast</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/explanation.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+<!-- =====================================================
+     SIDEBAR
+     ===================================================== -->
+
+<aside class="sidebar">
+
+    <a href="dashboard.html" class="side-brand">
+
+        <div class="brand-mark">
+            +
+        </div>
+
+        <div>
+            <strong>MyHealth Twin</strong>
+            <span>Health workspace</span>
+        </div>
+
+    </a>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            MY HEALTH
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html"
+               class="side-link">
+
+                <span class="side-icon">○</span>
+                Overview
+
+            </a>
+
+
+            <a href="patient.html"
+               class="side-link">
+
+                <span class="side-icon">□</span>
+                My profile
+
+            </a>
+
+
+            <a href="timeline.html"
+               class="side-link">
+
+                <span class="side-icon">↗</span>
+                Health journey
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="side-section">
+
+        <span class="side-label">
+            UNDERSTAND
+        </span>
+
+        <nav class="side-nav">
+
+            <a href="explanation.html"
+               class="side-link active">
+
+                <span class="side-icon">?</span>
+                Why this forecast
+
+            </a>
+
+
+            <a href="simulation.html"
+               class="side-link">
+
+                <span class="side-icon">◇</span>
+                Explore a what-if
+
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="prototype-note">
+
+            <span class="note-small">
+                RESEARCH PROTOTYPE
+            </span>
+
+            <p>
+                Using synthetic healthcare data.
+            </p>
+
+        </div>
+
+
+        <a href="index.html"
+           class="logout-link">
+
+            ← Leave workspace
+
+        </a>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN
+     ===================================================== -->
+
+<main class="dashboard-main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <div class="mobile-brand">
+
+            <div class="brand-mark">
+                +
+            </div>
+
+            <strong>
+                MyHealth Twin
+            </strong>
+
+        </div>
+
+
+        <div class="patient-area">
+
+            <div class="patient-avatar">
+                D
+            </div>
+
+            <div>
+
+                <strong id="patientName">
+    Patient
+</strong>
+
+<span id="patientIdDisplay">
+    --
+</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         CONTENT
+         ================================================= -->
+
+    <section class="dashboard-content">
+
+
+        <!-- INTRO -->
+
+        <div class="explanation-intro">
+
+            <p class="eyebrow">
+                MODEL EXPLANATION
+            </p>
+
+            <h1>
+                Why this forecast?
+            </h1>
+
+            <p>
+                The model looks at the current Digital Twin state
+                and uses patterns learned from the research dataset
+                to estimate future risk.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             FORECAST SUMMARY
+             ================================================= -->
+
+        <section class="forecast-summary-card">
+
+
+            <div class="forecast-summary-left">
+
+                <span class="small-label">
+                    365-DAY MODEL FORECAST
+                </span>
+
+                <h2>
+                    Estimated risk
+                </h2>
+
+                <p>
+                    Probability estimated by the trained
+                    Digital Twin + XGBoost model.
+                </p>
+
+            </div>
+
+
+            <div class="forecast-summary-number">
+
+                <strong id="forecastProbability">
+                    --
+                </strong>
+
+                <span>
+                    model probability
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SHAP EXPLANATION
+             ================================================= -->
+
+        <section class="explanation-section">
+
+
+            <div class="section-heading">
+
+                <span class="small-label">
+                    FEATURE CONTRIBUTIONS
+                </span>
+
+                <h2>
+                    What influenced the model?
+                </h2>
+
+                <p>
+                    These values represent how individual patient-state
+                    features contributed to the model's output for
+                    this particular prediction.
+                </p>
+
+            </div>
+
+
+
+            <div class="feature-explanation">
+
+
+                <!-- FEATURE 1 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            B
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Change in BMI
+                            </strong>
+
+                            <span>
+                                Adaptive BMI change
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveDeltaBmi"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 2 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            B
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Current BMI
+                            </strong>
+
+                            <span>
+                                Adaptive BMI state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveBmi"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 3 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            H
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                HDL
+                            </strong>
+
+                            <span>
+                                Adaptive HDL state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveHdl"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 4 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            L
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                LDL
+                            </strong>
+
+                            <span>
+                                Adaptive LDL state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveLdl"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 5 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            L
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Change in LDL
+                            </strong>
+
+                            <span>
+                                Adaptive LDL change
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveDeltaLdl"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 6 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            T
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Triglycerides
+                            </strong>
+
+                            <span>
+                                Adaptive triglyceride state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveDeltaTriglycerides"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 7 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            C
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Total cholesterol
+                            </strong>
+
+                            <span>
+                                Adaptive cholesterol state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-positive"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveTotalCholesterol"
+                            class="positive">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 8 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            T
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Triglycerides
+                            </strong>
+
+                            <span>
+                                Adaptive triglyceride state
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-positive"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveTriglycerides"
+                            class="positive">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 9 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            C
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Change in cholesterol
+                            </strong>
+
+                            <span>
+                                Adaptive cholesterol change
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-negative"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveDeltaTotalCholesterol"
+                            class="negative">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 10 -->
+
+                <div class="feature-row">
+
+                    <div class="feature-info">
+
+                        <div class="feature-icon">
+                            H
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Change in HDL
+                            </strong>
+
+                            <span>
+                                Adaptive HDL change
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-impact">
+
+                        <div class="impact-track">
+
+                            <div
+                                class="impact-positive"
+                                style="width: 0%;">
+                            </div>
+
+                        </div>
+
+                        <strong
+                            id="shapAdaptiveDeltaHdl"
+                            class="positive">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             HOW TO READ
+             ================================================= -->
+
+        <section class="reading-section">
+
+
+            <div class="reading-copy">
+
+                <span class="small-label">
+                    HOW TO READ THIS
+                </span>
+
+                <h2>
+                    Contributions, not causes.
+                </h2>
+
+                <p>
+                    A feature contribution shows how the model's
+                    prediction changes when considering that feature.
+                    It does not establish that the feature caused
+                    the health outcome.
+                </p>
+
+            </div>
+
+
+            <div class="reading-guide">
+
+                <div class="guide-item">
+
+                    <span class="guide-bar negative-bar"></span>
+
+                    <div>
+
+                        <strong>
+                            Negative contribution
+                        </strong>
+
+                        <p>
+                            Pushes the model output lower.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="guide-item">
+
+                    <span class="guide-bar positive-bar"></span>
+
+                    <div>
+
+                        <strong>
+                            Positive contribution
+                        </strong>
+
+                        <p>
+                            Pushes the model output higher.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DIGITAL TWIN ROLE
+             ================================================= -->
+
+        <section class="twin-explanation">
+
+
+            <div class="twin-explanation-copy">
+
+                <span class="small-label">
+                    THE DIGITAL TWIN
+                </span>
+
+                <h2>
+                    The prediction starts
+                    with an evolving state.
+                </h2>
+
+                <p>
+                    Instead of sending only the latest measurement
+                    to the forecasting model, the Digital Twin maintains
+                    an adaptive representation of the patient's recent
+                    history.
+                </p>
+
+            </div>
+
+
+            <div class="twin-flow">
+
+                <div class="flow-item">
+
+                    <span>
+                        01
+                    </span>
+
+                    <strong>
+                        Previous
+                        state
+                    </strong>
+
+                </div>
+
+
+                <div class="flow-symbol">
+                    +
+                </div>
+
+
+                <div class="flow-item">
+
+                    <span>
+                        02
+                    </span>
+
+                    <strong>
+                        New
+                        observation
+                    </strong>
+
+                </div>
+
+
+                <div class="flow-symbol">
+                    →
+                </div>
+
+
+                <div class="flow-item final">
+
+                    <span>
+                        03
+                    </span>
+
+                    <strong>
+                        Updated
+                        state
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             LIMITATION / NOTICE
+             ================================================= -->
+
+        <section class="explanation-notice">
+
+            <div class="notice-symbol">
+                i
+            </div>
+
+            <div>
+
+                <strong>
+                    Important interpretation note
+                </strong>
+
+                <p>
+                    This explanation describes the behavior of the
+                    machine-learning model on synthetic research data.
+                    SHAP contributions should not be interpreted as
+                    causal effects, medical diagnoses, or treatment
+                    recommendations.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             NEXT ACTION
+             ================================================= -->
+
+        <div class="explanation-next">
+
+            <a href="simulation.html"
+               class="main-button">
+
+                Explore a what-if scenario →
+
+            </a>
+
+        </div>
+
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+<script src="js/patient-session.js"></script>
+<script src="js/explanation.js"></script>
+
+</body>
+
+</html>
